@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CSS Styling Demo</title>
+        <link rel="stylesheet" href="style.css">
+<style>
+h2{color:darkslateblue;font-size:28px}.intro{line-height:1.7}
+</style>
+</head>
+<body>
+    <h1 style="color:teal;">Welcome to CSS</h1>
+    <h2>Internal CSS Heading</h2>
+    <p class="intro">This paragraph uses an internal CSS class.</p>
+    <p class="note">This paragraph is styled by the external stylesheet.</p>
+</body>
+</html>
+ 
+/* Save the following separately as style.css */
+body{font-family:Arial,sans-serif;margin:30px;background-color:#f4f7fb}
+.note{color:#333;font-size:18px;background-color:#e2f0ff;padding:10px}
+
+Output:
+ 
+ 
+EXPERIMENT NO 12
+
+AIM:  To demonstrate element , class , ID , attribute and combined CSS selectors along with specifity and inheritance.
+
+Program:
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Profile</title>
+<style>
+body{font-family:Arial,sans-serif;color:#27364b}
+p{font-size:16px}.highlight{color:darkgreen}#student-name{color:navy}
+input[type="email"]{border:2px solid teal;padding:6px}p.highlight
+{background:#eaf7ea;padding:8px}</style>
+</head>
+<body>
+    <h1 id="student-name">Student Profile</h1>
+    <p>Name: Aanya Sharma</p>
+    <p class="highlight">Course: Computer Science Engineering</p>
+    <p class="highlight">Interests: Coding, reading and design</p>
+    <label for="email">Email:</label> 
+    <input id="email" type="email" value="aanya@example.com">
+</body>
+</html>
+

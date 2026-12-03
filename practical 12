@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment No.13 - Service Card Layout</title>
+    <style>
+        /* Universal box-sizing */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        /* Container */
+        .container {
+            width: 90%;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        /* Service Card - Main Box Model Example */
+        .card {
+            width: 300px;
+            height: 320px;
+            background-color: white;
+            border: 2px solid #4CAF50;
+            border-radius: 10px;
+            margin: 15px;
+            padding: 20px;
+            display: inline-block;
+            vertical-align: top;
+            box-sizing: border-box;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .card:hover {
+            background-color: #e8f5e9;
+            border-color: #2e7d32;
+        }
+
+        .card h2 {
+            color: #4CAF50;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 22px;
+            font-weight: bold;
+            color: #333;
+            margin: 10px 0;
+        }
+
+        .btn {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Box-sizing comparison */
+        .box-demo {
+            margin-top: 40px;
+            background: white;
+            padding: 20px;
+            border: 2px dashed #333;
+        }
+
+        .content-box {
+            box-sizing: content-box;
+            width: 200px;
+            height: 100px;
+            padding: 20px;
+            border: 5px solid red;
+            background: #ffebee;
+            margin: 10px auto;
+        }
+
+        .border-box {
+            box-sizing: border-box;
+            width: 200px;
+            height: 100px;
+            padding: 20px;
+            border: 5px solid green;
+            background: #e8f5e9;
+            margin: 10px auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Our Services</h1>
+
+    <div class="container">
+        <!-- Card 1 -->
+        <div class="card">
+            <h2>Web Design</h2>
+            <p>We create modern, responsive and user-friendly websites for your business.</p>
+            <div class="price">₹4999/-</div>
+            <button class="btn">Book Now</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <h2>App Development</h2>
+            <p>We build fast and secure Android & iOS mobile apps with best UI design.</p>
+            <div class="price">₹9999/-</div>
+            <button class="btn">Book Now</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <h2>SEO Services</h2>
+            <p>Rank your website on Google with our expert SEO and digital marketing services.</p>
+            <div class="price">₹2999/-</div>
+            <button class="btn">Book Now</button>
+        </div>
+    </div>
+
+
+</body>
+</html>

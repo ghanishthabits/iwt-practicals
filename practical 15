@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Classes & Elements</title>
+<style>
+  body{font-family:Arial;text-align:center}
+  h1{color:#333}
+
+  /* Pseudo-element ::before - decorative content */
+  h1::before{content:"★ "}
+  h1::after{content:" ★"}
+
+  /* Pseudo-element ::first-letter */
+  p::first-letter{font-size:2rem;color:red}
+
+  /* Pseudo-classes */
+  a{color:blue;text-decoration:none}
+  a:hover{color:red}       /* on mouse over */
+  a:active{color:green}    /* on click */
+  a:visited{color:purple}
+
+  button{background:#333;color:#fff;padding:10px 20px;border:none}
+  button:hover{background:#c0392b}
+  button:active{transform:scale(0.95)}
+
+  li:first-child{color:red}
+  li:last-child{color:green}
+  li:nth-child(2){color:blue}
+  input:focus{border:2px solid orange;outline:none}
+
+  /* ::before / ::after to insert content without HTML */
+  .box{border:1px solid #333;padding:15px;margin:20px}
+  .box::before
+  .box::after
+</style>
+</head>
+<body>
+  <h1>My Webpage</h1>
+  <p>Welcome to my website. This is a demo of pseudo classes.</p>
+  <a href="#">Click This Link</a><br><br>
+  <button>Hover Me</button><br><br>
+  <input type="text" placeholder="Click here to focus">
+  <ul>
+    <li>First Item</li>
+    <li>Second Item</li>
+    <li>Last Item</li>
+  </ul>
+  <div class="box">Hello World</div>
+</body>
+</html>

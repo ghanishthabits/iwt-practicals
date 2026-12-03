@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Food Menu</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: brown;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .item {
+            background-color: white;
+            width: 200px;
+            padding: 15px;
+            text-align: center;
+            border: 2px solid brown;
+            border-radius: 10px;
+            flex: 1 1 200px;
+            max-width: 250px;
+        }
+
+        .item img {
+            width: 100%;
+            height: 150px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: darkred;
+        }
+
+        p {
+            color: green;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+            }
+
+            .item {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="item">
+            <img src="https://placehold.co/200x150?text=Pizza"
+                 alt="Pizza">
+            <h2>Pizza</h2>
+            <p>Price: Rs. 150</p>
+        </div>
+
+        <div class="item">
+            <img src="https://placehold.co/200x150?text=Burger"
+                 alt="Burger">
+            <h2>Burger</h2>
+            <p>Price: Rs. 100</p>
+        </div>
+
+        <div class="item">
+            <img src="https://placehold.co/200x150?text=Pasta"
+                 alt="Pasta">
+            <h2>Pasta</h2>
+            <p>Price: Rs. 120</p>
+        </div>
+
+        <div class="item">
+            <img src="https://placehold.co/200x150?text=Sandwich"
+                 alt="Sandwich">
+            <h2>Sandwich</h2>
+            <p>Price: Rs. 80</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
+

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Variables, Inheritance, Cascade</title>
+<style>
+  /* 1. CSS VARIABLES - :root = global */
+  :root{
+    --main-color: #c0392b;
+    --bg: #f4f4f4;
+    --pad: 15px;
+  }
+
+  /* 2. INHERITANCE - body color/font inherited by p, div */
+  body{
+    font-family: Arial;
+    color: #333; /* inherited */
+    background: var(--bg);
+    text-align: center;
+  }
+
+  /* 3. CASCADE & SPECIFICITY */
+  p{color: blue;} /* Specificity: 0,0,1 */
+  .text{color: green;} /* 0,1,0 - wins over p */
+  #special{color: red;} /* 1,0,0 - wins over class */
+
+  .box{
+    background: var(--main-color);
+    color: white;
+    padding: var(--pad);
+    margin: 15px auto;
+    width: 250px;
+    border-radius: 8px;
+  }
+  /* Variable override - local variable */
+  .box2{--main-color: #2980b9;}
+</style>
+</head>
+<body>
+  <h1>CSS Variables Demo</h1>
+
+  <p class="text">I am green - Class beats Tag</p>
+  <p class="text" id="special">I am red - ID beats Class</p>
+  <p>I am blue - only Tag rule</p>
+
+  <div class="box">Box 1 - Uses --main-color Red</div>
+  <div class="box box2">Box 2 - Variable Changed to Blue</div>
+</body>
+</html>

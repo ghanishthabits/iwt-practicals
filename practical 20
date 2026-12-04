@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Fest</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+.events{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:15px}
+.card{background:#f9f9f9;border-radius:10px;text-align:center;padding-bottom:10px}
+.card img{width:100%;height:150px;object-fit:cover}
+@media(max-width:768px){.events{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<h2 style="text-align:center;padding:15px;background:#6a11cb;color:white">College Fest 🎉</h2>
+
+<div class="events">
+  <div class="card"><img src="dance.jpg" loading="lazy" alt="Dance"><h3>Dance</h3><button>Register</button></div>
+  <div class="card"><img src="music.jpg" loading="lazy" alt="Music"><h3>Music</h3><button>Register</button></div>
+  <div class="card"><img src="coding.jpg" loading="lazy" alt="Coding"><h3>Coding</h3><button>Register</button></div>
+</div>
+
+</body>
+</html>
+

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Spectrum Fest (sample)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav><strong>Spectrum Fest</strong><a href="#events">Events</a><a href="#schedule">Schedule</a><a
+                href="#promo">Promo</a></nav>
+    </header>
+    <main>
+        <h1>Two days of music, dance and code</h1>
+        <p>Sample page for a fictional college fest.</p>
+        <img src="media/hero.png" alt="Abstract festival lights">
+        <section id="events">
+            <h2>Events</h2>
+            <div class="events">
+                <article class="card"><img src="media/music.png" alt="Battle of Bands">
+                    <h3>Battle of Bands</h3>
+                    <p>Student bands compete on the open-air stage.</p>
+                </article>
+                <article class="card"><img src="media/dance.png" alt="Dance Night">
+                    <h3>Dance Night</h3>
+                    <p>Solo and group performances.</p>
+                </article>
+                <article class="card"><img src="media/tech.png" alt="Hack Sprint">
+                    <h3>Hack Sprint</h3>
+                    <p>Build a working idea in six hours.</p>
+                </article>
+            </div>
+        </section>
+        <section id="schedule">
+            <h2>Schedule</h2>
+            <table>
+                <tr>
+                    <th>Time</th>
+                    <th>Event</th>
+                    <th>Venue</th>
+                </tr>
+                <tr>
+                    <td>Day 1, 10 am</td>
+                    <td>Hack Sprint</td>
+                    <td>Lab block</td>
+                </tr>
+                <tr>
+                    <td>Day 1, 6 pm</td>
+                    <td>Battle of Bands</td>
+                    <td>Open stage</td>
+                </tr>
+                <tr>
+                    <td>Day 2, 6 pm</td>
+                    <td>Dance Night</td>
+                    <td>Auditorium</td>
+                </tr>
+            </table>
+        </section>
+        <section id="promo">
+            <h2>Promo</h2><video controls autoplay muted preload="auto">
+                <source src="media/promo.mp4" type="video/mp4">Your browser cannot play this video.
+            </video>
+        </section>
+    </main>
+    <footer>Fictional event, for coursework practice.</footer>
+</body>
+
+</html>
+After :
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Spectrum Fest (sample)</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            background: #fff8ee;
+            color: #1d1233;
+            line-height: 1.6
+        }
+
+        header,
+        main,
+        footer {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 16px
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center
+        }
+
+        nav strong {
+            margin-right: auto
+        }
+
+        a {
+            color: #6b21a8
+        }
+
+        img,
+        video {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 12px
+        }
+
+        h1 {
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            line-height: 1.1
+        }
+
+        .events {
+            display: grid;
+            gap: 16px;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr))
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 12px;
+            box-shadow: 0 2px 10px #0001
+        }
+
+        video {
+            width: 100%;
+            aspect-ratio: 16/9
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse
+        }
+
+        td,
+        th {
+            padding: 8px;
+            border-bottom: 1px solid #ddd;
+            text-align: left
+        }
+
+        @media (max-width:480px) {
+            nav strong {
+                width: 100%
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav><strong>Spectrum Fest</strong><a href="#events">Events</a><a href="#schedule">Schedule</a><a
+                href="#promo">Promo</a></nav>
+    </header>
+    <main>
+        <h1>Two days of music, dance and code</h1>
+        <p>Sample page for a fictional college fest.</p>
+        <picture>
+            <source type="image/webp"
+                srcset="media/hero-640.webp 640w, media/hero-1280.webp 1280w, media/hero-1920.webp 1920w"
+                sizes="(max-width: 1100px) calc(100vw - 32px), 1068px"><img src="media/hero-1280.jpg"
+                srcset="media/hero-640.jpg 640w, media/hero-1280.jpg 1280w, media/hero-1920.jpg 1920w"
+                sizes="(max-width: 1100px) calc(100vw - 32px), 1068px" width="1280" height="720"
+                alt="Abstract festival lights" fetchpriority="high">
+        </picture>
+        <section id="events">
+            <h2>Events</h2>
+            <div class="events">
+                <article class="card">
+                    <picture>
+                        <source type="image/webp" srcset="media/music-400.webp 400w, media/music-800.webp 800w"
+                            sizes="(max-width: 583px) calc(100vw - 56px), (max-width: 860px) 45vw, 340px"><img
+                            src="media/music-800.jpg" srcset="media/music-400.jpg 400w, media/music-800.jpg 800w"
+                            sizes="(max-width: 583px) calc(100vw - 56px), (max-width: 860px) 45vw, 340px" width="800"
+                            height="450" alt="Battle of Bands" loading="lazy" decoding="async">
+                    </picture>
+                    <h3>Battle of Bands</h3>
+                    <p>Student bands compete on the open-air stage.</p>
+                </article>
+                <article class="card">
+                    <picture>
+                        <source type="image/webp" srcset="media/dance-400.webp 400w, media/dance-800.webp 800w"
+                            sizes="(max-width: 583px) calc(100vw - 56px), (max-width: 860px) 45vw, 340px"><img
+                            src="media/dance-800.jpg" srcset="media/dance-400.jpg 400w, media/dance-800.jpg 800w"
+                            sizes="(max-width: 583px) calc(100vw - 56px), (max-width: 860px) 45vw, 340px" width="800"
+                            height="450" alt="Dance Night" loading="lazy" decoding="async">
+                    </picture>
+                    <h3>Dance Night</h3>
+                    <p>Solo and group performances.</p>
+                </article>
+                <article class="card">
+                    <picture>
+                        <source type="image/webp" srcset="media/tech-400.webp 400w, media/tech-800.webp 800w"
+                            sizes="(max-width: 583px) calc(100vw - 56px), (max-width: 860px) 45vw, 340px"><img
+                            src="media/tech-800.jpg" srcset="media/tech-400.jpg 400w, media/tech-800.jpg 800w"
+                            sizes="(max-width: 583px) calc(100vw - 56px), (max-width: 860px) 45vw, 340px" width="800"
+                            height="450" alt="Hack Sprint" loading="lazy" decoding="async">
+                    </picture>
+                    <h3>Hack Sprint</h3>
+                    <p>Build a working idea in six hours.</p>
+                </article>
+            </div>
+        </section>
+        <section id="schedule">
+            <h2>Schedule</h2>
+            <table>
+                <tr>
+                    <th>Time</th>
+                    <th>Event</th>
+                    <th>Venue</th>
+                </tr>
+                <tr>
+                    <td>Day 1, 10 am</td>
+                    <td>Hack Sprint</td>
+                    <td>Lab block</td>
+                </tr>
+                <tr>
+                    <td>Day 1, 6 pm</td>
+                    <td>Battle of Bands</td>
+                    <td>Open stage</td>
+                </tr>
+                <tr>
+                    <td>Day 2, 6 pm</td>
+                    <td>Dance Night</td>
+                    <td>Auditorium</td>
+                </tr>
+            </table>
+        </section>
+        <section id="promo">
+            <h2>Promo</h2><video controls preload="none" poster="media/poster.jpg" playsinline width="1280"
+                height="720">
+                <source src="media/promo.mp4" type="video/mp4">Your browser cannot play this video.
+            </video>
+        </section>
+    </main>
+    <footer>Fictional event, for coursework practice.</footer>
+</body>
+
+</html>
+
